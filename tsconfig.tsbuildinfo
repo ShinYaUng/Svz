@@ -1,0 +1,1 @@
+{"root":["./src/counter.ts","./src/main.ts","./src/game/gamescene.ts","./src/game/types.ts","./src/game/entities/ally.ts","./src/game/entities/enemy.ts","./src/game/entities/player.ts","./src/game/entities/projectile.ts"],"version":"5.9.3"}
